@@ -1,4 +1,6 @@
-# XRESCUE
+<p align="center"><img src="X.png" width="128" alt="Isotipo de XRESCUE"></p>
+
+<h1 align="center">XRESCUE</h1>
 
 App para Mac que recupera fotos, videos y archivos XML borrados o de tarjetas de cámara formateadas. También respalda tarjetas con copias verificadas.
 
