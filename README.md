@@ -8,7 +8,9 @@ App para Mac que recupera fotos, videos y archivos XML borrados o de tarjetas de
 
 ## Tutorial
 
-![Tutorial de XRESCUE: cómo recuperar fotos y videos, respaldar, comparar copias y medir discos](tutorial.gif)
+[![Ver el tutorial de XRESCUE en YouTube](tutorial.jpg)](https://youtu.be/48W2-rgTT8o)
+
+**[Ver el tutorial en YouTube](https://youtu.be/48W2-rgTT8o)** (1:36): recuperar archivos, respaldar tarjetas, comparar copias y medir discos.
 
 ## Qué hace
 
