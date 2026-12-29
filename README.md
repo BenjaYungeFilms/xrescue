@@ -6,10 +6,16 @@ App para Mac que recupera fotos, videos y archivos XML borrados o de tarjetas de
 
 **[Descargar la última versión](https://github.com/BenjaYungeFilms/xrescue/releases/latest)**
 
+## Tutorial
+
+[![Ver el tutorial de XRESCUE](tutorial.jpg)](https://github.com/BenjaYungeFilms/xrescue/blob/main/tutorial.mp4)
+
 ## Qué hace
 
 - **Recuperar:** escanea la tarjeta, muestra lo encontrado y guarda lo que elijas en otro disco. La tarjeta se lee en modo solo lectura.
 - **Respaldar:** copia los archivos a uno o más discos y verifica cada copia, o clona la tarjeta completa.
+- **Comparar copia:** comprueba si una copia es igual a su original.
+- **Velocidad:** mide un disco y dice si alcanza para grabar o editar.
 - **Actualizaciones:** la app avisa cuando hay una versión nueva.
 
 Probada con archivos reales de Sony FX30 y Panasonic Lumix S1H. El soporte para otras marcas sigue en pruebas. Ninguna app puede garantizar la recuperación: lo que ya se sobrescribió no se puede rescatar.
